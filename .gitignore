@@ -10,3 +10,9 @@ __pycache__/
 /flatpak/*.flatpak
 /flatpak/flatpak
 /.flatpak-builder
+*.apk
+*.aab
+*.exe
+*.jks
+*.keystore
+key.properties
